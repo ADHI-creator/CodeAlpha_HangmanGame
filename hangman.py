@@ -36,7 +36,6 @@ while attempts > 0 and "_" in display:
 
     # Step 8: Check the guessed letter
     if guess in secret_word:
-
         for i in range(len(secret_word)):
             if secret_word[i] == guess:
                 display[i] = guess
