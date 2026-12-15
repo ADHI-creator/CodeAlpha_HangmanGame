@@ -26,12 +26,10 @@ while attempts > 0 and "_" in display:
     if len(guess) != 1 or not guess.isalpha():
         print("Please enter a single letter!")
         continue
-    attempts -= 1
 
     # Step 7: Check duplicate guesses
     if guess in guessed_letters:
         print("You already guessed that letter!")
-        print("Attempts ledt:",attempts)
         continue
 
     guessed_letters.append(guess)
